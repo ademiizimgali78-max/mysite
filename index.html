@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Опрос о пищевых отходах (НИШ Уральск)</title>
+</head>
+<body>
+
+<h2>Опрос: Пищевые отходы</h2>
+
+<form>
+
+<p>1. В каком ты классе?</p>
+<input type="text"><br><br>
+
+<p>2. Ты ешь в школьной столовой?</p>
+<input type="radio" name="q1"> Да<br>
+<input type="radio" name="q1"> Нет<br><br>
+
+<p>3. Как часто ты оставляешь еду?</p>
+<input type="radio" name="q2"> Каждый день<br>
+<input type="radio" name="q2"> Часто<br>
+<input type="radio" name="q2"> Иногда<br>
+<input type="radio" name="q2"> Никогда<br><br>
+
+<p>4. Сколько еды ты обычно оставляешь?</p>
+<input type="radio" name="q3"> Много<br>
+<input type="radio" name="q3"> Средне<br>
+<input type="radio" name="q3"> Немного<br><br>
+
+<p>5. Почему ты оставляешь еду?</p>
+<input type="checkbox"> Невкусно<br>
+<input type="checkbox"> Большие порции<br>
+<input type="checkbox"> Не голоден<br>
+<input type="checkbox"> Спешка<br>
+<input type="checkbox"> Другое<br><br>
+
+<p>6. Замечаешь ли ты, что другие оставляют еду?</p>
+<input type="radio" name="q4"> Да, почти все<br>
+<input type="radio" name="q4"> Многие<br>
+<input type="radio" name="q4"> Немногие<br>
+<input type="radio" name="q4"> Нет<br><br>
+
+<p>7. Как ты оцениваешь количество пищевых отходов?</p>
+<input type="radio" name="q5"> Очень много<br>
+<input type="radio" name="q5"> Много<br>
+<input type="radio" name="q5"> Мало<br><br>
+
+<p>8. Что чаще всего остаётся?</p>
+<input type="checkbox"> Хлеб<br>
+<input type="checkbox"> Суп<br>
+<input type="checkbox"> Второе блюдо<br>
+<input type="checkbox"> Салат<br><br>
+
+<p>9. Хотел(а) бы ты уменьшить количество отходов?</p>
+<input type="radio" name="q6"> Да<br>
+<input type="radio" name="q6"> Нет<br><br>
+
+<p>10. Как можно уменьшить отходы?</p>
+<input type="text"><br><br>
+
+<button type="button" onclick="finish()">Отправить</button>
+
+</form>
+
+<h3 id="result"></h3>
+
+<script>
+function finish() {
+    document.getElementById("result").innerText =
+    "Спасибо за участие в опросе!";
+}
+</script>
+
+</body>
+  </html>
